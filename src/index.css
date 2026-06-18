@@ -1,0 +1,126 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+  color: white;
+}
+
+.parent{
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: rgb(78, 127, 216);
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  border-radius: 30px;
+  margin: 20px;
+  padding: 20px;
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+  /* margin: 10px; */
+
+}
+img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-size: cover;
+}
+button{
+  display: flex;
+  align-items: center;
+  height: 30px;
+  width: 70px;
+  color: #dadada;
+  background-color: transparent;
+  border: 2px solid #dadada;
+  outline: none;
+  font-size: 14px;
+  border-radius: 5px;
+  justify-content: center;
+
+}
+
+.center{
+  height: 210px;
+  display: flex;
+  margin-top: 40px;
+  flex-direction: column;
+  line-height: 30px;
+}
+
+h2{
+  font-size: 20px;
+  color: rgb(165, 7, 7);
+}
+
+h1{
+  font-size: 22px;
+  color: rgb(165, 7, 7);
+}
+span{
+  font-size: 12px;
+  color: black;
+  font-weight: 700;
+  margin-left: 10px;
+  padding-top: 7px;
+}
+.level{
+  display: flex;
+  background-color: transparent;
+  height: 40px;
+  align-items: center;
+}
+.level1{
+  margin-right: 10px;
+  background-color: rgb(202, 196, 186);
+  color: white;
+  height: 30px;
+  width: 100px;
+  text-align: center;
+  color: black;
+}
+.bottom{
+  display: flex;
+  background-color: transparent;
+  height: 90px;
+  margin-bottom: 50px;
+  justify-content: space-between;
+  border-top: 1px solid rgb(187, 169, 169);
+  align-items: center;
+  
+  
+}
+.price{
+  height: 50px;
+  background-color: transparent;
+}
+h3{
+  font-size: 20px;
+  color: black;
+  background-color: transparent;
+  font-weight: 700;
+}
+p{
+  font-size: 14px;
+  color: rgb(173, 140, 140);
+  font-weight: 500;
+}
+
+.btn{
+  font-size: 16px;
+  color: white;
+  border-radius: 7px;
+  background-color: black;
+  height: 30px;
+  width: 100px;
+}
